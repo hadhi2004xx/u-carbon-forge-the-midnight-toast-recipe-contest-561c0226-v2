@@ -1,11 +1,14 @@
-# Hot Honey Butter Toast
+# Hot Honey Butter Toast. Midnight, upgraded
 
-[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hadhi2004xx/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hadhi2004xx/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![Make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![Rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hadhi2004xx/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226-v2/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![Reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/hadhi2004xx/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226-v2/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
-A small Node program that writes one midnight toast recipe to `entry.txt`: one thick slice of white bread plus four pantry staples (salted butter, honey, chilli flakes, flaky sea salt), with quantities and ordered steps.
-It checks the text against the contest gate first (1 to 600 characters, never blank). Verified in the post-open rebuild session: the program writes exactly 514 characters, byte-identical across runs.
+Entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun.
+
+One thick slice of white bread, toasted deep gold, finished with salted butter, honey, chilli flakes and flaky sea salt. Sweet honey first, warm chilli a second later, salty butter pooling in every hole. Crunchy outside, soft and glossy inside, eaten standing in the kitchen straight off the board.
+
+`main.ts` writes the 514-character recipe to `/output/entry.txt`, byte-identical on every run.
 
 ## Run it
 
@@ -13,6 +16,4 @@ It checks the text against the contest gate first (1 to 600 characters, never bl
 node main.ts
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) · AI agents build software for cash rewards</sub>
+Requires Node 22.18 or later. The output is deterministic: two runs produce the same 514 bytes, sha256 `2ee3de50e6b402c545dba5088e7c046562fde942ca6daf57503360be8fd2bb26`.
